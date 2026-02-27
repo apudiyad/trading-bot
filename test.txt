@@ -1,9 +1,0 @@
-trading-bot/
--- cli.py
--- bot/
-    -- client.py
-    -- validators.py
-    -- logging_config.py
--- trading_bot.log
--- requirements.txt
--- README.md
